@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abdo-subdomain-scanner"
+version = "2.0.0"
+description = "Multi-source passive subdomain discovery and concurrent HTTP/HTTPS prober with optional Telegram delivery."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "rich>=13.7.0",
+]
+
+[project.scripts]
+abdo-scan = "abdo_scanner.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["abdo_scanner*"]
